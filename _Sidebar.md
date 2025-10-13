@@ -1,8 +1,13 @@
 - [[Home]]
 - [[Scripts]]
-  - [[Border Script]]
-  - [[Event System]] 
-  - [[Game Manager]]
-  - [[Main Menu]]
-  - [[Player]]
-  - [[Territorio Handler]]
+  - Core
+    - [[Game Manager]]
+  - Debug
+    - [[Event System]]
+  - Player
+    - [[Player]]
+  - UI
+    - [[Border Script]]
+    - [[Main Menu]]
+  - World
+    - [[Territorio Handler]]
