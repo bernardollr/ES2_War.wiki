@@ -4,7 +4,7 @@ Uma visão geral de todos os scripts organizados por categoria.
 
 ## 🎯 Core (Gerenciamento Principal)
 
-### 🕹️ [Game Manager](GameManager.md)
+### 🕹️ [Game Manager](https://github.com/bernardollr/ES2_War/wiki/Game-Manager)
 - Script central que gerencia o estado do jogo
 - Controla regras, progresso e transições entre fases
 
