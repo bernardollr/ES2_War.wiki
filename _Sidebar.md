@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Scripts]]
   - [[Border Script]]
-  - [[Event System Debugger]] 
+  - [[Event System]] 
   - [[Game Manager]]
   - [[Main Menu]]
   - [[Player]]
